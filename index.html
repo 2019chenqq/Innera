@@ -461,9 +461,10 @@
     try { choice = localStorage.getItem(key); } catch (_) { choice = null; }
 
     function loadTag() {
-      // Never pass URL parameters or fragments to an unverified GTM container.
+      // Do not load the tag on URLs with parameters or fragments.
       if (tagLoaded || location.search || location.hash) return;
       tagLoaded = true;
+      window['ga-disable-G-3H0W121DCX'] = false;
       window.dataLayer = window.dataLayer || [];
       function gtag() { window.dataLayer.push(arguments); }
       gtag('consent', 'default', {
@@ -488,7 +489,18 @@
       banner.hidden = true;
       settings.hidden = false;
       if (value === 'granted') loadTag();
-      if (value === 'denied' && tagLoaded) location.reload();
+      if (value === 'denied') stopTracking();
+    }
+
+    function stopTracking() {
+      window['ga-disable-G-3H0W121DCX'] = true;
+      for (const cookie of document.cookie.split(';')) {
+        const name = cookie.trim().split('=')[0];
+        if (!/^_ga(?:_|$)|^_gid$/.test(name)) continue;
+        document.cookie = `${name}=; Max-Age=0; Path=/`;
+        document.cookie = `${name}=; Max-Age=0; Path=/; Domain=${location.hostname}`;
+      }
+      if (tagLoaded) location.reload();
     }
 
     accept.addEventListener('click', () => saveChoice('granted'));
@@ -497,6 +509,9 @@
       banner.hidden = false;
       settings.hidden = true;
       accept.focus();
+    });
+    window.addEventListener('storage', (event) => {
+      if (event.key === key && event.newValue === 'denied') stopTracking();
     });
 
     if (choice === 'granted' || choice === 'denied') {
