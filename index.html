@@ -436,6 +436,78 @@
   <p>copyright © 2026 心域 Innera All rights reserved.</p>
 </footer>
 
+<section class="analytics-consent" id="analytics-consent" aria-labelledby="analytics-consent-title" hidden>
+  <div class="analytics-consent-copy">
+    <h2 id="analytics-consent-title">分析 Cookie 選擇</h2>
+    <p>我們希望用 Google Analytics 了解官網的基本瀏覽情況。只有在你同意後才會載入分析標籤；拒絕不影響網站使用。你可以隨時變更選擇。</p>
+  </div>
+  <div class="analytics-consent-actions">
+    <button type="button" id="analytics-consent-reject">拒絕分析</button>
+    <button type="button" id="analytics-consent-accept">同意分析</button>
+  </div>
+</section>
+<button class="analytics-consent-settings" id="analytics-consent-settings" type="button" hidden>分析 Cookie 設定</button>
+
+<script>
+  (() => {
+    const key = 'innera_analytics_consent';
+    const banner = document.getElementById('analytics-consent');
+    const settings = document.getElementById('analytics-consent-settings');
+    const accept = document.getElementById('analytics-consent-accept');
+    const reject = document.getElementById('analytics-consent-reject');
+    let tagLoaded = false;
+    let choice;
+
+    try { choice = localStorage.getItem(key); } catch (_) { choice = null; }
+
+    function loadTag() {
+      // Never pass URL parameters or fragments to an unverified GTM container.
+      if (tagLoaded || location.search || location.hash) return;
+      tagLoaded = true;
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { window.dataLayer.push(arguments); }
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        analytics_storage: 'denied'
+      });
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+      gtag('set', {
+        page_location: location.origin + location.pathname,
+        page_referrer: ''
+      });
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-NSZQN47C';
+      document.head.appendChild(script);
+    }
+
+    function saveChoice(value) {
+      try { localStorage.setItem(key, value); } catch (_) {}
+      banner.hidden = true;
+      settings.hidden = false;
+      if (value === 'granted') loadTag();
+      if (value === 'denied' && tagLoaded) location.reload();
+    }
+
+    accept.addEventListener('click', () => saveChoice('granted'));
+    reject.addEventListener('click', () => saveChoice('denied'));
+    settings.addEventListener('click', () => {
+      banner.hidden = false;
+      settings.hidden = true;
+      accept.focus();
+    });
+
+    if (choice === 'granted' || choice === 'denied') {
+      settings.hidden = false;
+      if (choice === 'granted') loadTag();
+    } else {
+      banner.hidden = false;
+    }
+  })();
+</script>
+
 <script>
   (function () {
     const navbar = document.querySelector(".navbar");
