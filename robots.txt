@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://2019chenqq.github.io/HTML/sitemap.xml
+Sitemap: https://innerahealthcare.com/sitemap.xml
