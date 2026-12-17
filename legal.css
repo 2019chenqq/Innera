@@ -1,0 +1,143 @@
+/* Shared reading layout for the two legal documents. */
+body {
+  margin: 0;
+  background: white;
+  font: 16px/1.85 var(--in-font);
+  color: var(--in-text);
+}
+*, *::before, *::after { box-sizing: border-box; }
+
+.legal {
+  padding: calc(var(--in-bar) + 44px) 0 var(--in-space);
+  background: linear-gradient(135deg, #e5f3ff, #edf9f6) top / 100% 350px no-repeat,
+              var(--in-light);
+  overflow-wrap: anywhere;
+}
+.legal .in-wrap { max-width: 1160px; }
+.legal a { color: #28678f; text-underline-offset: 4px; }
+.legal :focus-visible { outline: 3px solid #186e88; outline-offset: 3px; }
+.legal-tabs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+.legal-tabs a {
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 8px 18px;
+  text-decoration: none;
+}
+.legal-tabs a:hover { background: white; }
+.legal-tabs [aria-current] { background: var(--in-blue); color: white; }
+.legal-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(24px, 3vw, 44px);
+}
+.legal-index, .legal-copy {
+  border: 1px solid var(--in-line);
+  border-radius: 22px;
+  background: white;
+  box-shadow: 0 10px 36px #21476108;
+}
+.legal-index {
+  position: sticky;
+  top: calc(var(--in-bar) + 18px);
+  flex: 0 0 28%;
+  padding: 12px;
+  z-index: 1;
+}
+.legal-index summary {
+  cursor: pointer;
+  padding: 6px 12px;
+  font-weight: 700;
+  color: var(--in-ink);
+}
+.legal-index nav {
+  display: grid;
+  gap: 2px;
+  margin-top: 8px;
+  max-height: calc(100dvh - var(--in-bar) - 122px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.legal-index a {
+  padding: 9px 12px;
+  border-radius: 10px;
+  color: var(--in-text);
+  font-size: 15px;
+  line-height: 1.55;
+  text-decoration: none;
+}
+.legal-index a:focus-visible { outline-offset: -3px; }
+.legal-index a:hover { background: var(--in-light); }
+.legal-index a[aria-current] { background: #e5f3ff; color: #20577c; font-weight: 600; }
+.legal-copy {
+  flex: 1;
+  min-width: 0;
+  max-width: 860px;
+  margin-inline: auto;
+  padding: clamp(32px, 4vw, 56px);
+  color: #364f61;
+  line-height: 1.95;
+}
+.legal-copy :is(h1,h2,strong) { color: var(--in-ink); }
+.legal-copy h1 {
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.4;
+  margin: 0;
+  text-wrap: balance;
+}
+.legal-copy h1 + p { color: var(--in-green); font-size: 15px; margin: 10px 0 26px; }
+.legal-copy h2 {
+  margin: 36px 0 14px;
+  padding-top: 28px;
+  border-top: 1px solid var(--in-line);
+  font-size: clamp(21px, 2vw, 25px);
+  line-height: 1.5;
+}
+.legal-copy h2:target { color: #26688e; }
+.legal-copy p { margin: 12px 0; }
+.legal-copy ul { padding-inline-start: 1.4em; margin: 12px 0; }
+.legal-copy li { margin-block: 10px; }
+.legal-copy li::marker { color: var(--in-blue); }
+.legal-copy blockquote {
+  margin: 24px 0;
+  border-inline-start: 4px solid var(--in-green);
+  border-radius: 0 14px 14px 0;
+  padding: 16px 20px;
+  background: #edf8f5;
+}
+.legal-top { display: block; width: fit-content; margin: 28px auto 0; padding: 6px 12px; }
+
+@media (max-width: 930px) {
+  .legal { padding-top: calc(var(--in-bar) + 24px); }
+  .legal-layout { display: block; }
+  .legal-index {
+    top: calc(var(--in-bar) + 6px);
+    border-radius: 14px;
+    margin-bottom: 16px;
+    padding: 6px;
+    box-shadow: 0 6px 18px #21476110;
+  }
+  .legal-index nav { max-height: 52dvh; }
+  .legal-copy h2 { scroll-margin-top: 48px; }
+  .legal-tabs { margin-bottom: 16px; }
+}
+@media (max-width: 600px) {
+  .legal-tabs { justify-content: space-between; gap: 2px; }
+  .legal-tabs a { font-size: 14px; padding: 9px 8px; }
+  .legal-copy { padding: 26px 18px; border-radius: 18px; }
+  .legal-copy h1 { font-size: clamp(22px, 6vw, 28px); }
+  .legal-copy h2 { margin-top: 26px; padding-top: 20px; }
+  .legal-copy blockquote { padding: 12px; margin: 16px 0; }
+}
+@media print {
+  .in-header, .in-footer, .legal-tabs, .legal-index, .legal-top { display: none; }
+  .legal, .legal-copy { padding: 0; background: white; box-shadow: none; border: none; }
+  .legal .in-wrap { width: 100%; }
+  .legal-copy h2 { break-after: avoid; }
+}

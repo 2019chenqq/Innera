@@ -1,0 +1,96 @@
+/* V11 trust center. The shared hero and page rhythm come from home.css. */
+.trust-center .home-title { white-space: normal; text-wrap: balance; }
+.trust-center :is(.shortcuts,.topics) a { text-decoration: none; }
+.trust-center :focus-visible { outline: 3px solid #186e88; outline-offset: 4px; }
+.trust-center .sharing { max-width: 720px; margin: 18px auto 0; }
+.trust-center .sharing a { color: #265e84; }
+.trust-center .flow li { align-items: center; }
+.trust-center .intro { grid-template-columns:51% 49%; padding:50px 0 90px; min-height:clamp(540px,43vw,665px); }
+.trust-center .eyebrow { font-size:15px; }
+.trust-center .home-title { font-size:min(9.3cqw,55px); margin:18px 0; }
+.trust-center .copy p { text-wrap:pretty; }
+.trust-center .art { display:block; width:100%; }
+.trust-center figure { width:100%; margin:0; }
+.trust-center .shortcuts { display:flex; gap:10px; margin-top:30px; flex-wrap:wrap; }
+.trust-center .shortcuts a, .trust-center .docs>* { display:flex; align-items:center; gap:8px; color:#2b5e80; background:#ffffffde; font-weight:550; }
+.trust-center span[aria-hidden] { display:inline-flex; flex:none; color:#387ba6; }
+.trust-center .shortcuts a { border:1px solid #c8deed; padding:10px 14px; border-radius:12px; font-size:15px; box-shadow:0 3px 8px #497b9d09; }
+.trust-center .shortcuts svg { width:19px; height:19px; }
+.trust-center .shortcuts a:hover, .trust-center .docs a:hover, .trust-center .topics a:hover { background:#fff; box-shadow:0 8px 20px #2e5f8617; color:#18587f; border-color:#8ab4d1; }
+.trust-center #security { padding-top:56px; }
+.trust-center #security h2, .trust-center #authorization h2, .trust-center #faq h2 { font-size:clamp(28px,2.65vw,39px); }
+.trust-center .safeguards article, .trust-center .roles article { display:flex; gap:20px; padding:30px 28px; background:var(--in-light); text-align:left; }
+.trust-center .safeguards article:nth-child(2) i, .trust-center .safeguards article:nth-child(3) i { color:#357e73; }
+.trust-center #authorization, .trust-center #faq { background:var(--in-light); }
+.trust-center .flow, .trust-center .roles, .trust-center .topics, .trust-center .split { display:grid; gap:22px; margin-top:46px; }
+.trust-center .flow, .trust-center .roles { grid-template-columns:repeat(3,1fr); }
+.trust-center .flow { list-style:none; padding:0; max-width:980px; margin:42px auto; }
+.trust-center .flow li { position:relative; display:grid; justify-items:center; gap:12px; font-size:19px; font-weight:650; color:var(--in-ink); }
+.trust-center .flow i { width:82px; height:82px; border:1px solid var(--in-line); }
+.trust-center .flow li:nth-child(2) i { background:#dff4ee; border-color:#acd8cd; box-shadow:0 0 0 7px #edf8f4; color:#28786b; }
+.trust-center .flow li:nth-child(2) { color:#276e64; }
+.trust-center .flow li:not(:last-child):before, .trust-center .flow li:not(:last-child):after { content:''; position:absolute; top:41px; left:calc(50% + 62px); width:calc(100% - 102px); border-top:2px dashed #91b7d1; }
+.trust-center .flow li:not(:last-child):after { top:36px; left:calc(150% - 51px); width:10px; height:10px; border:solid #7aa3bf; border-width:2px 2px 0 0; transform:rotate(45deg); }
+.trust-center .roles article { background:white; display:block; }
+.trust-center .roles i { width:48px; height:48px; background:#edf6fd; margin-bottom:14px; }
+.trust-center .notice { display:flex; align-items:center; justify-content:center; gap:12px; color:#285f5a; margin:30px auto 0; font-weight:550; }
+.trust-center .notice span { color:inherit; }
+.trust-center .split { grid-template-columns:44% 48%; gap:8%; text-align:left; align-items:center; margin:auto; }
+.trust-center .split .label { justify-content:start; }
+.trust-center .split .label:before { display:none; }
+.trust-center .docs { display:grid; gap:12px; }
+.trust-center .docs>* { background:var(--in-light); padding:18px 22px; gap:16px; border:1px solid var(--in-line); border-radius:14px; }
+.trust-center .docs a { text-decoration:underline; text-underline-offset:5px; text-decoration-color:#98b9d0; }
+.trust-center .topics { grid-template-columns:repeat(4,1fr); max-width:980px; margin:40px auto 26px; }
+.trust-center .topics a { display:grid; justify-items:center; gap:12px; background:white; border:1px solid var(--in-line); padding:25px 10px; border-radius:18px; font-weight:600; color:var(--in-ink); font-size:18px; }
+.trust-center .topics i { background:#eef7ff; }
+.trust-center .actions { justify-content:center; }
+
+@media(max-width:1220px) {
+  .trust-center .shortcuts { display:grid; grid-template-columns:1fr 1fr; width:min(95%,385px); }
+  .trust-center .shortcuts a { padding-left:20px; }
+}
+
+@media(max-width:930px) {
+  .trust-center .safeguards article { display:block; padding:22px; }
+  .trust-center .safeguards i { margin-bottom:16px; }
+  .trust-center .roles article { padding:20px; }
+  .trust-center .roles, .trust-center .topics { gap:12px; }
+  .trust-center .notice { text-align:left; }
+  .trust-center .shortcuts a { font-size:14px; padding:10px; }
+  .trust-center .copy p { font-size:16px; }
+}
+
+@media(max-width:760px) {
+  .trust-center .intro { grid-template-columns:1fr; padding:42px 0 54px; gap:20px; }
+  .trust-center .home-title { font-size:min(10cqw,42px); }
+  .trust-center .shortcuts { width:100%; margin:22px auto 0; max-width:375px; }
+  .trust-center .shortcuts a { justify-content:center; padding:10px 5px; }
+  .trust-center figure { max-width:330px; margin:auto; }
+  .trust-center #security h2, .trust-center #authorization h2, .trust-center #faq h2 { font-size:clamp(23px,6vw,30px); }
+  .trust-center .split, .trust-center .roles, .trust-center .flow { grid-template-columns:1fr; }
+  .trust-center .split { gap:28px; }
+  .trust-center .topics { grid-template-columns:1fr 1fr; }
+  .trust-center .topics a { font-size:16px; padding:17px 6px; }
+  .trust-center .flow { gap:42px; width:fit-content; }
+  .trust-center .flow li { display:flex; gap:20px; }
+  .trust-center .flow i { width:62px; height:62px; }
+  .trust-center .flow li:not(:last-child):before { top:70px; left:30px; width:0; height:26px; border-top:none; border-left:2px dashed #91b7d1; }
+  .trust-center .flow li:not(:last-child):after { top:82px; left:25px; transform:rotate(135deg); }
+  .trust-center .roles article, .trust-center .safeguards article { display:flex; gap:15px; }
+  .trust-center .roles i, .trust-center .safeguards i { width:46px; height:46px; }
+  .trust-center h3 { font-size:20px; }
+  .trust-center .notice { align-items:flex-start; }
+  .trust-center .notice span { margin-top:4px; }
+  .trust-center #connect p { text-align:left; }
+}
+.trust-center .narrow { display:none; }
+
+@media(max-width:540px) {
+  .trust-center .narrow { display:block; }
+}
+
+@media(min-width:1221px) and (max-width:1260px) {
+  .trust-center .shortcuts a { padding-inline:10px; }
+}
+.trust-center .flow li::before { content:none; margin:0; }

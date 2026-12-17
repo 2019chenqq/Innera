@@ -4,87 +4,53 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>加密與隱私 QA | 心域 Innera</title>
+  <link rel="canonical" href="https://innerahealthcare.com/FAQ/faq-privacy.html">
+  <meta property="og:title" content="加密與隱私 QA | 心域 Innera">
+  <meta property="og:description" content="加密與隱私 QA：了解日記與健康紀錄的加密保護、AI 資料處理、換機金鑰恢復與資料刪除。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://innerahealthcare.com/FAQ/faq-privacy.html">
+  <meta property="og:image" content="https://innerahealthcare.com/favicon.png">
+
   <meta name="description" content="加密與隱私 QA：了解日記與健康紀錄的加密保護、AI 資料處理、換機金鑰恢復與資料刪除。">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="faq.css">
   <link rel="icon" type="image/png" sizes="1200x1200" href="../favicon.png">
+<link rel="stylesheet" href="../site-shell.css">
+<script defer src="../site-shell.js"></script>
 </head>
 <body>
-  <header class="navbar">
-    <a class="logo-area" href="../index.html" aria-label="回到首頁">
-      <img src="../favicon.png" class="logo" alt="心域 Logo">
-      <div class="brand-text">
-        <div class="brand-title">
-          <h1>心域</h1>
-          <span>INNERA</span>
-        </div>
-      </div>
-    </a>
-
-    <button class="nav-toggle" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="primary-nav">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-    <nav id="primary-nav">
-      <a href="../index.html">首頁</a>
-      <div class="nav-item has-submenu">
-        <a href="../about/about.html">關於我們</a>
-        <button class="submenu-toggle" type="button" aria-label="展開關於我們子選單" aria-expanded="false">▾</button>
-        <div class="submenu">
-          <a href="../about/about.html#about-motivation">開發動機</a>
-          <a href="../about/about.html#about-expectation">我們期許</a>
-          <a href="../about/about.html#about-social">社會議題</a>
-          <a href="../about/about.html#about-timeline">發展時間線</a>
-          <a href="../about/about.html#about-roadmap">未來規劃</a>
-        </div>
-      </div>
-      <div class="nav-item has-submenu">
-        <a href="../guide/guide.html">App 導覽</a>
-        <button
-          class="submenu-toggle"
-          type="button"
-          aria-label="展開 App 導覽子選單"
-          aria-expanded="false"
-        >
-          ▾
-        </button>
-
-        <div class="submenu">
-          <a href="../guide/guide.html#quick-start">快速開始</a>
-          <a href="../guide/guide.html#daily-record">日常紀錄</a>
-          <a href="../guide/guide.html#trend">看懂趨勢</a>
-          <a href="../guide/guide.html#medicine">用藥管理</a>
-          <a href="../guide/guide.html#summary">帶進回診</a>
-        </div>
-      </div>
-
-      <a href="../clinician/clinician.html">醫療端</a>
-
-      <a href="../index.html#contact-us">聯繫我們</a>
-      <div class="nav-item has-submenu">
-        <a href="faq.html">常見問題</a>
-        <button class="submenu-toggle" type="button" aria-label="展開常見問題子選單" aria-expanded="false">▾</button>
-        <div class="submenu">
-          <a href="faq-emotion-trend.html">情緒趨勢圖</a>
-          <a href="faq-diary.html">日記功能</a>
-          <a href="faq-medication.html">藥物紀錄</a>
-          <a href="faq-privacy.html">加密與隱私</a>
-        </div>
-      </div>
+  <header class="in-header">
+  <a class="in-skip" href="#site-main">跳至主要內容</a>
+  <div class="in-wrap in-bar">
+    <a class="in-brand" href="../index.html" aria-label="心域 Innera 首頁"><img src="../favicon.png" alt="" width="44" height="44"><h1>心域</h1> Innera</a>
+    <nav id="primary-nav" aria-label="主要導覽">
+      <a href="../personal/index.html">個人使用</a>
+      <a href="../clinician/clinician.html">醫療合作</a>
+      <a href="../trust/index.html">信任中心</a>
+      <a href="../about/about.html">關於心域</a>
     </nav>
-  </header>
+    <a class="in-btn" href="../index.html#contact-us">合作洽詢</a>
+    <button class="in-menu" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="導覽選單"><span></span></button>
+  </div>
+</header>
 
-  <main class="faq-page privacy-page">
-    <section class="faq-wrap">
+  <main id="site-main" tabindex="-1" class="faq-page privacy-page">
+    <section class="faq-wrap in-wrap">
       <header class="faq-hero">
-        <p class="faq-kicker">FAQ / 加密與隱私</p>
-        <h2>加密與隱私 QA</h2>
+        <a class="faq-back" href="faq.html">← 返回常見問題</a>
+        <h2>加密與隱私</h2>
         <p>了解你的紀錄如何受到保護，以及 AI 回饋、換機與資料刪除時需要知道的事。</p>
       </header>
 
-      <nav class="privacy-topics" aria-label="本頁問題分類">
+      <div class="faq-layout">
+        <nav class="faq-nav" aria-label="切換問題分類">
+          <a href="faq-emotion-trend.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3V21H22M6 15l5-6 4 3 6-8"/></svg>情緒趨勢圖</a>
+          <a href="faq-diary.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5H5Q3 5 3 7V19Q3 21 5 21H17Q19 21 19 19V12M9 15l1-4 9-9 3 3-9 9Z"/></svg>日記功能</a>
+          <a href="faq-medication.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13L13 4C19-2 26 6 20 11L11 20C5 26-2 18 4 13ZM9 8l7 7"/></svg>藥物紀錄</a>
+          <a href="faq-privacy.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2Q17 5 21 5Q22 18 12 22Q2 18 3 5Q7 5 12 2ZM8 12l3 3 5-6"/></svg>加密與隱私</a>
+        </nav>
+        <div class="faq-content">
+          <nav class="privacy-topics" aria-label="本頁問題分類">
         <a href="#data-protection">資料加密</a>
         <a href="#key-recovery">換機與金鑰</a>
         <a href="#data-privacy">資料使用與刪除</a>
@@ -93,54 +59,45 @@
       <section class="faq-section" id="data-protection" aria-labelledby="protection-title">
         <h3 id="protection-title">資料如何受到保護</h3>
         <div class="faq-list">
-          <article class="faq-item">
-            <h4>Q1：心域如何保護我的日記與健康紀錄？</h4>
+          <details class="faq-item" open><summary><h4>Q1：心域如何保護我的日記與健康紀錄？</h4></summary>
             <p>A：心域針對日記及健康紀錄提供加密保護，將受保護的內容轉換為密文後再同步至雲端。查看時，App 會使用對應金鑰解密，讓你閱讀自己的紀錄。</p>
-          </article>
-          <article class="faq-item">
-            <h4>Q2：什麼是加密？資料上雲端後會直接顯示原文嗎？</h4>
+          </details>
+          <details class="faq-item"><summary><h4>Q2：什麼是加密？資料上雲端後會直接顯示原文嗎？</h4></summary>
             <p>A：你可以把加密想成替資料上鎖：受保護的內容在雲端以密文保存，需要正確的金鑰才能還原。部分維持同步與查詢所需的資訊，例如紀錄日期與更新時間，仍會保留供系統運作。</p>
-          </article>
-          <article class="faq-item">
-            <h4>Q3：心域使用什麼加密方式？</h4>
+          </details>
+          <details class="faq-item"><summary><h4>Q3：心域使用什麼加密方式？</h4></summary>
             <p>A：心域的資料加密機制採用 AES-GCM，除了保護內容，也能在解密時檢查加密資料是否遭到竄改。加密金鑰由 App 的安全儲存機制保存，供讀取受保護的紀錄使用。</p>
-          </article>
-          <article class="faq-item">
-            <h4>Q4：使用 AI 回饋時，AI 會讀取我的紀錄嗎？</h4>
-            <p>A：AI 回饋需要處理相關紀錄，才能產生回應。依使用的功能，分析內容可能包含日記、情緒、睡眠等資料。資料以加密形式保存，並不代表 AI 分析時完全不會接觸內容；實際處理範圍請參閱 App 內的功能說明與隱私政策。</p>
-          </article>
+          </details>
+          <details class="faq-item"><summary><h4>Q4：使用 AI 回饋時，AI 會讀取我的紀錄嗎？</h4></summary>
+            <p>A：AI 回饋需要處理相關紀錄，才能產生回應。依使用的功能，分析內容可能包含日記、情緒、睡眠等資料。資料以加密形式保存，並不代表 AI 分析時完全不會接觸內容；實際處理範圍請參閱 App 內的功能說明與隱私權政策。</p>
+          </details>
         </div>
       </section>
 
       <section class="faq-section" id="key-recovery" aria-labelledby="recovery-title">
         <h3 id="recovery-title">換機與金鑰恢復</h3>
         <div class="faq-list">
-          <article class="faq-item">
-            <h4>Q5：換手機或重新安裝後，還能讀取原本的資料嗎？</h4>
+          <details class="faq-item"><summary><h4>Q5：換手機或重新安裝後，還能讀取原本的資料嗎？</h4></summary>
             <p>A：取回加密紀錄需要完成雲端同步，也需要恢復對應的加密金鑰。換機或重新安裝前，請確認同步狀態，並妥善保存 App 提供的備援金鑰；僅登入同一帳號，不一定就能解密所有舊紀錄。</p>
-          </article>
-          <article class="faq-item">
-            <h4>Q6：為什麼登入帳號後，還需要恢復金鑰？</h4>
+          </details>
+          <details class="faq-item"><summary><h4>Q6：為什麼登入帳號後，還需要恢復金鑰？</h4></summary>
             <p>A：帳號登入用來確認你的身分，加密金鑰則用來解開受保護的內容。換機或重新安裝後，新裝置可能尚未持有原本的金鑰，因此需要依 App 指示完成恢復，才能閱讀既有紀錄。</p>
-          </article>
-          <article class="faq-item">
-            <h4>Q7：備援金鑰是什麼？可以提供給客服嗎？</h4>
+          </details>
+          <details class="faq-item"><summary><h4>Q7：備援金鑰是什麼？可以提供給客服嗎？</h4></summary>
             <p>A：備援金鑰是協助你恢復加密資料的重要憑證，請放在只有自己能取得的安全位置，避免分享給他人或放入客服訊息。若原裝置無法使用，又缺少有效的金鑰恢復方式，部分加密紀錄可能無法取回。</p>
-          </article>
+          </details>
         </div>
       </section>
 
       <section class="faq-section" id="data-privacy" aria-labelledby="privacy-title">
         <h3 id="privacy-title">資料使用與刪除</h3>
         <div class="faq-list">
-          <article class="faq-item">
-            <h4>Q8：心域會販售我的個人資料，或用來投放廣告嗎？</h4>
-            <p>A：依目前隱私政策，心域不會販售你的個人資料，也不會在未經你同意的情況下，將可識別個人身分的資料用於廣告行銷。提供雲端同步等功能時，必要資料會由受託服務供應商處理。</p>
-          </article>
-          <article class="faq-item">
-            <h4>Q9：我可以刪除自己的資料嗎？</h4>
-            <p>A：可以。你可以使用 App 已提供的刪除功能，或透過隱私政策中的聯絡窗口提出申請。刪除作業與備份淘汰需要處理時間，因此不代表所有備份會立即清除；實際保存期限請參閱 App 內的隱私政策。</p>
-          </article>
+          <details class="faq-item"><summary><h4>Q8：心域會販售我的個人資料，或用來投放廣告嗎？</h4></summary>
+            <p>A：依目前隱私權政策，心域不會販售你的個人資料，也不會在未經你同意的情況下，將可識別個人身分的資料用於廣告行銷。提供雲端同步等功能時，必要資料會由受託服務供應商處理。</p>
+          </details>
+          <details class="faq-item"><summary><h4>Q9：我可以刪除自己的資料嗎？</h4></summary>
+            <p>A：可以。你可以使用 App 已提供的刪除功能，或透過隱私權政策中的聯絡窗口提出申請。刪除作業與備份淘汰需要處理時間，因此不代表所有備份會立即清除；實際保存期限請參閱 App 內的隱私權政策。</p>
+          </details>
         </div>
       </section>
 
@@ -148,73 +105,85 @@
         <p>還有其他隱私或資料問題？歡迎<a href="../index.html#contact-us">聯繫我們</a>。來信時請勿附上密碼或備援金鑰。</p>
         <a class="privacy-back" href="faq.html">返回常見問題分類</a>
       </aside>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>copyright © 2026 心域 Innera All rights reserved.</p>
-  </footer>
+  <footer class="in-footer">
+  <div class="in-wrap">
+    <div class="in-map">
+      <div class="in-identity">
+        <a class="in-brand" href="../index.html"><img src="../favicon.png" width="44" height="44" alt="">心域 Innera</a>
+        <span>數位身心健康照護協作平台</span>
+        <span>讓兩次回診之間的變化，不再被遺忘。</span>
+        <div class="in-row"><a href="mailto:innera0120@gmail.com">Email</a><a href="https://www.instagram.com/innera0120.mentalhealthapp/">Instagram</a><a href="https://line.me/R/ti/p/%40768aiwjs">LINE</a></div>
+      </div>
+      <div>
+        <b>個人使用</b>
+        <a href="../personal/index.html">認識心域 App</a>
+        <a href="../personal/index.html#features">功能特色</a>
+        <a href="../guide/guide.html">使用教學</a>
+        <a href="../personal/index.html#download">App 下載</a>
+      </div>
+      <div>
+        <b>醫療合作</b>
+        <a href="../clinician/clinician.html">醫療端介紹</a>
+        <a href="../clinician/clinician.html#connection">照護連結</a>
+        <a href="../clinician/clinician.html#clinical-system">產品展示</a>
+        <a href="../index.html#contact-us">合作洽詢</a>
+      </div>
+      <div>
+        <b>信任中心</b>
+        <a href="../trust/index.html#security">資料安全</a>
+        <a href="../trust/index.html#authorization">資料授權機制</a>
+        <a href="../FAQ/faq-privacy.html">加密與隱私 FAQ</a>
+        <a href="../privacy.html">隱私權政策</a>
+        <a href="../FAQ/faq.html">常見問題</a>
+      </div>
+      <div>
+        <b>關於心域</b>
+        <a href="../about/about.html">關於心域</a>
+        <a href="../about/about.html#mission">品牌理念</a>
+        <a href="../about/about.html#team">認識我們</a>
+        <a href="../about/about.html#articles">衛教文章</a>
+        <a href="../about/about.html#contact">聯絡我們</a>
+      </div>
+    </div>
+    <details class="in-more">
+      <summary>更多教學、常見問題與品牌資訊</summary>
+      <div class="in-row">
+        <a href="../guide/guide.html#quick-start">快速開始</a>
+        <a href="../guide/guide.html#daily-record">日常紀錄</a>
+        <a href="../guide/guide.html#trend">趨勢</a>
+        <a href="../guide/guide.html#medicine">用藥</a>
+        <a href="../guide/guide.html#summary">回診摘要</a>
+        <a href="../FAQ/faq-emotion-trend.html">情緒趨勢 FAQ</a>
+        <a href="../FAQ/faq-diary.html">日記 FAQ</a>
+        <a href="../FAQ/faq-medication.html">用藥 FAQ</a>
+        <a href="../articles/index.html">心理健康專欄</a>
+        <a href="../about/about.html#about-motivation">開發動機</a>
+        <a href="../about/about.html#about-expectation">品牌願景</a>
+        <a href="../about/about.html#about-social">社會責任</a>
+        <a href="../about/about.html#about-timeline">發展歷程</a>
+        <a href="../about/about.html#about-roadmap">未來藍圖</a>
+      </div>
+    </details>
+    <div class="in-row in-stores">
+      <b>App 下載</b>
+      <a href="https://play.google.com/store/apps/details?id=tw.heartsshine.app">Google Play</a>
+      <a href="https://apps.apple.com/app/%E5%BF%83%E5%9F%9F/id6761364532">App Store</a>
+    </div>
+    <div>心域提供身心健康紀錄、資訊整理及照護溝通輔助功能，不提供醫療診斷或治療建議，亦不取代醫療專業判斷。</div>
+    <div class="in-row in-legal">
+      <span>© 2026 Innera. All rights reserved.</span>
+      <a href="../privacy.html">隱私權政策</a>
+      <a href="../terms.html">服務條款</a>
+      <a href="../index.html#analytics-consent-settings">Cookie 設定</a>
+    </div>
+  </div>
+</footer>
 
-  <script>
-    (function () {
-      const navbar = document.querySelector(".navbar");
-      const navToggle = document.querySelector(".nav-toggle");
-      const primaryNav = document.getElementById("primary-nav");
-      const submenuItems = primaryNav ? Array.from(primaryNav.querySelectorAll(".has-submenu")) : [];
 
-      function closeMobileNav() {
-        if (!navbar || !navToggle) {
-          return;
-        }
-
-        navbar.classList.remove("is-open");
-        navToggle.setAttribute("aria-expanded", "false");
-
-        submenuItems.forEach((item) => {
-          item.classList.remove("submenu-open");
-          const toggle = item.querySelector(".submenu-toggle");
-          if (toggle) {
-            toggle.setAttribute("aria-expanded", "false");
-          }
-        });
-      }
-
-      if (!navbar || !navToggle || !primaryNav) {
-        return;
-      }
-
-      navToggle.addEventListener("click", () => {
-        const isOpen = navbar.classList.toggle("is-open");
-        navToggle.setAttribute("aria-expanded", String(isOpen));
-      });
-
-      primaryNav.querySelectorAll("a").forEach((anchor) => {
-        anchor.addEventListener("click", () => {
-          if (window.matchMedia("(max-width: 768px)").matches) {
-            closeMobileNav();
-          }
-        });
-      });
-
-      submenuItems.forEach((item) => {
-        const toggle = item.querySelector(".submenu-toggle");
-        if (!toggle) {
-          return;
-        }
-
-        toggle.addEventListener("click", (event) => {
-          event.preventDefault();
-          const isSubmenuOpen = item.classList.toggle("submenu-open");
-          toggle.setAttribute("aria-expanded", String(isSubmenuOpen));
-        });
-      });
-
-      window.addEventListener("resize", () => {
-        if (!window.matchMedia("(max-width: 768px)").matches) {
-          closeMobileNav();
-        }
-      });
-    })();
-  </script>
 </body>
 </html>
