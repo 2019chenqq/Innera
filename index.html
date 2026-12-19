@@ -492,6 +492,36 @@
 
     function gtag() { window.dataLayer.push(arguments); }
 
+    // GA4 can flush queued events after consent changes, especially in tabs
+    // kept open for unsent drafts. Check again at dispatch, before GTM caches
+    // the browser transports. Leave forms and other destinations untouched.
+    function guardAnalyticsRequests() {
+      function blocked(input) {
+        let url;
+        try {
+          url = new URL(input instanceof Request ? input.url : input, document.baseURI);
+        } catch (_) {
+          return false;
+        }
+        return /(^|\.)google-analytics\.com$/.test(url.hostname) &&
+          url.pathname.endsWith('/collect') &&
+          (window[disableKey] || analyticsPaused || readChoice() !== 'granted');
+      }
+
+      const fetchRequest = window.fetch;
+      window.fetch = function (input, ...args) {
+        if (blocked(input)) return Promise.resolve(new Response(null, { status: 204 }));
+        return fetchRequest.call(window, input, ...args);
+      };
+      const beacon = navigator.sendBeacon;
+      if (beacon) {
+        navigator.sendBeacon = function (url, ...args) {
+          if (blocked(url)) return true; // Suppress fallback retries.
+          return beacon.call(navigator, url, ...args);
+        };
+      }
+    }
+
     function loadTag() {
       // Never pass URL parameters or fragments to an unverified GTM container.
       if (location.search || location.hash) return;
@@ -504,6 +534,7 @@
         return;
       }
       tagLoaded = true;
+      guardAnalyticsRequests();
       window.dataLayer = window.dataLayer || [];
       gtag('consent', 'default', {
         ad_storage: 'denied',
@@ -516,6 +547,7 @@
         page_location: location.origin + location.pathname,
         page_referrer: ''
       });
+      window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
       const script = document.createElement('script');
       script.async = true;
       script.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-NSZQN47C';
