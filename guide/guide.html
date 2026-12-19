@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>App 使用導覽 | 心域 Innera</title>
+  <link rel="canonical" href="https://innerahealthcare.com/guide/guide.html">
+  <meta property="og:title" content="App 使用導覽 | 心域 Innera">
+  <meta property="og:description" content="心域 App 使用導覽：從日常紀錄、趨勢分析、用藥管理到回診整理，快速了解心域如何把零碎的身心狀態整理成可回顧的脈絡。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://innerahealthcare.com/guide/guide.html">
+  <meta property="og:image" content="https://innerahealthcare.com/favicon.png">
+
   <meta
     name="description"
     content="心域 App 使用導覽：從日常紀錄、趨勢分析、用藥管理到回診整理，快速了解心域如何把零碎的身心狀態整理成可回顧的脈絡。"
@@ -13,6 +20,8 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="guide.css">
   <link rel="icon" type="image/png" sizes="1200x1200" href="../favicon.png">
+<link rel="stylesheet" href="../site-shell.css">
+<script defer src="../site-shell.js"></script>
 </head>
 
 <body class="guide-page">
@@ -20,140 +29,47 @@
   <!-- =========================
        Navbar
   ========================== -->
-  <header class="navbar">
-    <a class="logo-area" href="../index.html" aria-label="回到首頁">
-      <img src="../favicon.png" class="logo" alt="心域 Logo">
-      <div class="brand-text">
-        <div class="brand-title">
-          <h1>心域</h1>
-          <span>INNERA</span>
-        </div>
-      </div>
-    </a>
-
-    <button
-      class="nav-toggle"
-      type="button"
-      aria-label="開啟導覽選單"
-      aria-expanded="false"
-      aria-controls="primary-nav"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-    <nav id="primary-nav">
-      <a href="../index.html">首頁</a>
-
-      <div class="nav-item has-submenu">
-        <a href="../about/about.html">關於我們</a>
-        <button
-          class="submenu-toggle"
-          type="button"
-          aria-label="展開關於我們子選單"
-          aria-expanded="false"
-        >
-          ▾
-        </button>
-
-        <div class="submenu">
-          <a href="../about/about.html#about-motivation">開發動機</a>
-          <a href="../about/about.html#about-expectation">我們期許</a>
-          <a href="../about/about.html#about-social">社會議題</a>
-          <a href="../about/about.html#about-timeline">發展時間線</a>
-          <a href="../about/about.html#about-roadmap">未來規劃</a>
-        </div>
-      </div>
-
-      <div class="nav-item has-submenu">
-        <a href="guide.html" aria-current="page">App 導覽</a>
-        <button
-          class="submenu-toggle"
-          type="button"
-          aria-label="展開 App 導覽子選單"
-          aria-expanded="false"
-        >
-          ▾
-        </button>
-
-        <div class="submenu">
-          <a href="guide.html#quick-start">快速開始</a>
-          <a href="guide.html#daily-record">日常紀錄</a>
-          <a href="guide.html#trend">看懂趨勢</a>
-          <a href="guide.html#medicine">用藥管理</a>
-          <a href="guide.html#summary">帶進回診</a>
-        </div>
-      </div>
-      <a href="../clinician/clinician.html">醫療端</a>
-      <a href="../index.html#contact-us">聯繫我們</a>
-
-      <div class="nav-item has-submenu">
-        <a href="../FAQ/faq.html">常見問題</a>
-        <button
-          class="submenu-toggle"
-          type="button"
-          aria-label="展開常見問題子選單"
-          aria-expanded="false"
-        >
-          ▾
-        </button>
-
-        <div class="submenu">
-          <a href="../FAQ/faq-emotion-trend.html">情緒趨勢圖</a>
-          <a href="../FAQ/faq-diary.html">日記功能</a>
-          <a href="../FAQ/faq-medication.html">藥物紀錄</a>
-          <a href="../FAQ/faq-privacy.html">加密與隱私</a>
-        </div>
-      </div>
+  <header class="in-header">
+  <a class="in-skip" href="#site-main">跳至主要內容</a>
+  <div class="in-wrap in-bar">
+    <a class="in-brand" href="../index.html" aria-label="心域 Innera 首頁"><img src="../favicon.png" alt="" width="44" height="44"><span>心域</span> Innera</a>
+    <nav id="primary-nav" aria-label="主要導覽">
+      <a href="../personal/index.html">個人使用</a>
+      <a href="../clinician/clinician.html">醫療合作</a>
+      <a href="../trust/index.html">信任中心</a>
+      <a href="../about/about.html">關於心域</a>
     </nav>
-  </header>
+    <a class="in-btn" href="../index.html#contact-us">合作洽詢</a>
+    <button class="in-menu" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="導覽選單"><span></span></button>
+  </div>
+</header>
 
 
-  <main>
+  <main id="site-main" tabindex="-1">
 
     <!-- =========================
          Hero
     ========================== -->
-    <section class="guide-hero">
-      <div class="guide-hero-inner">
-        <span class="guide-eyebrow">USER GUIDE</span>
-
-        <h1>
-          從記錄，
-          <br>
-          到看懂自己的變化。
-        </h1>
-
-        <p>
-          用幾分鐘熟悉心域的核心流程：
-          留下日常、看見趨勢、整理用藥，再把重要變化帶進回診。
-        </p>
-
+    <section class="guide-hero" aria-labelledby="guide-title">
+      <div class="in-wrap">
+        <a class="guide-back" href="../personal/index.html">← 個人使用</a>
+        <div class="guide-eyebrow" lang="en">APP USER GUIDE</div>
+        <h1 id="guide-title">從記錄，<br><span>到看懂自己的變化。</span></h1>
+        <p>用幾分鐘熟悉心域的核心流程：<br>留下日常、看見趨勢、整理用藥，再把重要變化帶進回診。</p>
         <div class="guide-hero-actions">
-          <a href="#quick-start" class="guide-primary-btn">
-            開始使用
-          </a>
-
-          <a href="#daily-record" class="guide-secondary-btn">
-            看怎麼記錄
-          </a>
+          <a href="#quick-start" class="in-btn">開始使用</a>
+          <a href="#daily-record" class="in-btn in-alt">看怎麼記錄</a>
         </div>
       </div>
     </section>
 
-
-    <!-- =========================
-         Sticky Guide Menu
-    ========================== -->
     <nav class="guide-menu" aria-label="App 使用導覽章節">
-      <a href="#quick-start">快速開始</a>
-      <a href="#daily-record">日常紀錄</a>
-      <a href="#trend">看懂趨勢</a>
-      <a href="#medicine">用藥管理</a>
-      <a href="#summary">帶進回診</a>
+      <a href="#quick-start"><span>快速</span>開始</a>
+      <a href="#daily-record"><span>日常</span>紀錄</a>
+      <a href="#trend"><span>看懂</span>趨勢</a>
+      <a href="#medicine"><span>用藥</span>管理</a>
+      <a href="#summary"><span>帶進</span>回診</a>
     </nav>
-
 
     <!-- =========================
          Quick Start
@@ -940,7 +856,7 @@
         </p>
       </div>
 
-      <a href="../FAQ/faq.html">
+      <a class="in-btn" href="../FAQ/faq.html">
         查看常見問題
         <span aria-hidden="true">→</span>
       </a>
@@ -949,77 +865,79 @@
   </main>
 
 
-  <footer>
-    <p>copyright © 2026 心域 Innera All rights reserved.</p>
-  </footer>
-
-
-  <!-- =========================
-       Navbar Script
-  ========================== -->
-  <script>
-    (function () {
-      const navbar = document.querySelector(".navbar");
-      const navToggle = document.querySelector(".nav-toggle");
-      const primaryNav = document.getElementById("primary-nav");
-      const submenuItems = primaryNav
-        ? Array.from(primaryNav.querySelectorAll(".has-submenu"))
-        : [];
-
-      function closeMobileNav() {
-        if (!navbar || !navToggle) return;
-
-        navbar.classList.remove("is-open");
-        navToggle.setAttribute("aria-expanded", "false");
-
-        submenuItems.forEach((item) => {
-          item.classList.remove("submenu-open");
-
-          const toggle = item.querySelector(".submenu-toggle");
-
-          if (toggle) {
-            toggle.setAttribute("aria-expanded", "false");
-          }
-        });
-      }
-
-      if (!navbar || !navToggle || !primaryNav) return;
-
-      navToggle.addEventListener("click", () => {
-        const isOpen = navbar.classList.toggle("is-open");
-        navToggle.setAttribute("aria-expanded", String(isOpen));
-      });
-
-      submenuItems.forEach((item) => {
-        const toggle = item.querySelector(".submenu-toggle");
-
-        if (!toggle) return;
-
-        toggle.addEventListener("click", (event) => {
-          event.preventDefault();
-          event.stopPropagation();
-
-          const isOpen = item.classList.toggle("submenu-open");
-
-          toggle.setAttribute("aria-expanded", String(isOpen));
-        });
-      });
-
-      primaryNav.querySelectorAll("a").forEach((anchor) => {
-        anchor.addEventListener("click", () => {
-          if (window.matchMedia("(max-width: 768px)").matches) {
-            closeMobileNav();
-          }
-        });
-      });
-
-      window.addEventListener("resize", () => {
-        if (!window.matchMedia("(max-width: 768px)").matches) {
-          closeMobileNav();
-        }
-      });
-    })();
-  </script>
+  <footer class="in-footer">
+  <div class="in-wrap">
+    <div class="in-map">
+      <div class="in-identity">
+        <a class="in-brand" href="../index.html"><img src="../favicon.png" width="44" height="44" alt="">心域 Innera</a>
+        <span>數位身心健康照護協作平台</span>
+        <span>讓兩次回診之間的變化，不再被遺忘。</span>
+        <div class="in-row"><a href="mailto:innera0120@gmail.com">Email</a><a href="https://www.instagram.com/innera0120.mentalhealthapp/">Instagram</a><a href="https://line.me/R/ti/p/%40768aiwjs">LINE</a></div>
+      </div>
+      <div>
+        <b>個人使用</b>
+        <a href="../personal/index.html">認識心域 App</a>
+        <a href="../personal/index.html#features">功能特色</a>
+        <a href="../guide/guide.html">使用教學</a>
+        <a href="../personal/index.html#download">App 下載</a>
+      </div>
+      <div>
+        <b>醫療合作</b>
+        <a href="../clinician/clinician.html">醫療端介紹</a>
+        <a href="../clinician/clinician.html#connection">照護連結</a>
+        <a href="../clinician/clinician.html#clinical-system">產品展示</a>
+        <a href="../index.html#contact-us">合作洽詢</a>
+      </div>
+      <div>
+        <b>信任中心</b>
+        <a href="../trust/index.html#security">資料安全</a>
+        <a href="../trust/index.html#authorization">資料授權機制</a>
+        <a href="../FAQ/faq-privacy.html">加密與隱私 FAQ</a>
+        <a href="../privacy.html">隱私權政策</a>
+        <a href="../FAQ/faq.html">常見問題</a>
+      </div>
+      <div>
+        <b>關於心域</b>
+        <a href="../about/about.html">關於心域</a>
+        <a href="../about/about.html#mission">品牌理念</a>
+        <a href="../about/about.html#team">認識我們</a>
+        <a href="../about/about.html#articles">衛教文章</a>
+        <a href="../about/about.html#contact">聯絡我們</a>
+      </div>
+    </div>
+    <details class="in-more">
+      <summary>更多教學、常見問題與品牌資訊</summary>
+      <div class="in-row">
+        <a href="../guide/guide.html#quick-start">快速開始</a>
+        <a href="../guide/guide.html#daily-record">日常紀錄</a>
+        <a href="../guide/guide.html#trend">趨勢</a>
+        <a href="../guide/guide.html#medicine">用藥</a>
+        <a href="../guide/guide.html#summary">回診摘要</a>
+        <a href="../FAQ/faq-emotion-trend.html">情緒趨勢 FAQ</a>
+        <a href="../FAQ/faq-diary.html">日記 FAQ</a>
+        <a href="../FAQ/faq-medication.html">用藥 FAQ</a>
+        <a href="../articles/index.html">心理健康專欄</a>
+        <a href="../about/about.html#about-motivation">開發動機</a>
+        <a href="../about/about.html#about-expectation">品牌願景</a>
+        <a href="../about/about.html#about-social">社會責任</a>
+        <a href="../about/about.html#about-timeline">發展歷程</a>
+        <a href="../about/about.html#about-roadmap">未來藍圖</a>
+      </div>
+    </details>
+    <div class="in-row in-stores">
+      <b>App 下載</b>
+      <a href="https://play.google.com/store/apps/details?id=tw.heartsshine.app">Google Play</a>
+      <a href="https://apps.apple.com/app/%E5%BF%83%E5%9F%9F/id6761364532">App Store</a>
+    </div>
+    <div>心域提供身心健康紀錄、資訊整理及照護溝通輔助功能，不提供醫療診斷或治療建議，亦不取代醫療專業判斷。</div>
+    <div class="in-row in-legal">
+      <span>© 2026 Innera. All rights reserved.</span>
+      <a href="../privacy.html">隱私權政策</a>
+      <a href="../terms.html">服務條款</a>
+      <a href="../index.html#analytics-consent-settings">Cookie 設定</a>
+    </div>
+  </div>
+</footer>
 
 
   <!-- =========================
@@ -1027,39 +945,28 @@
   ========================== -->
   <script>
     (function () {
-      const menuLinks = Array.from(document.querySelectorAll(".guide-menu a"));
-
-      const sections = menuLinks
-        .map((link) => ({
-          link,
-          target: document.querySelector(link.getAttribute("href"))
-        }))
-        .filter((item) => item.target);
+      const menu = document.querySelector('.guide-menu');
+      const sections = Array.from(menu.querySelectorAll('a'), link => ({
+        link,
+        target: document.querySelector(link.hash)
+      }));
+      let active;
 
       function updateActiveSection() {
+        const edge = menu.getBoundingClientRect().bottom + 12;
         let current = null;
-
-        sections.forEach((item) => {
-          const rect = item.target.getBoundingClientRect();
-
-          if (rect.top <= 220) {
-            current = item;
-          }
-        });
-
-        menuLinks.forEach((link) => {
-          link.classList.remove("is-active");
-        });
-
-        if (current) {
-          current.link.classList.add("is-active");
+        for (const { link, target } of sections) {
+          if (target.getBoundingClientRect().top <= edge) current = link;
         }
+        if (current === active) return;
+        active?.removeAttribute('aria-current');
+        current?.setAttribute('aria-current', 'location');
+        active = current;
       }
 
-      window.addEventListener("scroll", updateActiveSection, {
-        passive: true
-      });
-
+      window.addEventListener('scroll', updateActiveSection, { passive: true });
+      window.addEventListener('resize', updateActiveSection);
+      window.addEventListener('pageshow', updateActiveSection);
       updateActiveSection();
     })();
   </script>

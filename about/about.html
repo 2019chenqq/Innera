@@ -4,151 +4,131 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>關於我們 | 心域 Innera</title>
+  <link rel="canonical" href="https://innerahealthcare.com/about/about.html">
+  <meta property="og:title" content="關於我們 | 心域 Innera">
+  <meta property="og:description" content="了解心域 Innera 的開發動機與我們的期許，探索我們如何打造更溫柔、可被信任的身心照護工具。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://innerahealthcare.com/about/about.html">
+  <meta property="og:image" content="https://innerahealthcare.com/favicon.png">
+
   <meta name="description" content="了解心域 Innera 的開發動機與我們的期許，探索我們如何打造更溫柔、可被信任的身心照護工具。">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="about.css">
   <link rel="icon" type="image/png" sizes="1200x1200" href="../favicon.png">
+<link rel="stylesheet" href="../site-shell.css">
+<script defer src="../site-shell.js"></script>
 </head>
 <body class="about-page">
-  <header class="navbar">
-    <a class="logo-area" href="../index.html" aria-label="回到首頁">
-      <img src="../favicon.png" class="logo" alt="心域 Logo">
-      <div class="brand-text">
-        <div class="brand-title">
-          <h1>心域</h1>
-          <span>INNERA</span>
-        </div>
-      </div>
-    </a>
-
-    <button class="nav-toggle" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="primary-nav">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-    <nav id="primary-nav">
-      <a href="../index.html">首頁</a>
-
-      <div class="nav-item has-submenu">
-        <a href="about.html" aria-current="page">關於我們</a>
-
-        <button
-          class="submenu-toggle"
-          type="button"
-          aria-label="展開關於我們子選單"
-          aria-expanded="false"
-        >
-          ▾
-        </button>
-
-        <div class="submenu">
-          <a href="#about-motivation">開發動機</a>
-          <a href="#about-expectation">我們期許</a>
-          <a href="#about-social">社會議題</a>
-          <a href="#about-timeline">發展時間線</a>
-          <a href="#about-roadmap">未來規劃</a>
-        </div>
-      </div>
-
-      <div class="nav-item has-submenu">
-        <a href="../guide/guide.html">App 導覽</a>
-
-        <button
-          class="submenu-toggle"
-          type="button"
-          aria-label="展開 App 導覽子選單"
-          aria-expanded="false"
-        >
-          ▾
-        </button>
-
-        <div class="submenu">
-          <a href="../guide/guide.html#quick-start">快速開始</a>
-          <a href="../guide/guide.html#daily-record">日常紀錄</a>
-          <a href="../guide/guide.html#trend">看懂趨勢</a>
-          <a href="../guide/guide.html#medicine">用藥管理</a>
-          <a href="../guide/guide.html#summary">帶進回診</a>
-        </div>
-      </div>
-
-      <a href="../clinician/clinician.html">醫療端</a>
-
-      <a href="../index.html#contact-us">聯繫我們</a>
-
-      <div class="nav-item has-submenu">
-        <a href="../FAQ/faq.html">常見問題</a>
-
-        <button
-          class="submenu-toggle"
-          type="button"
-          aria-label="展開常見問題子選單"
-          aria-expanded="false"
-        >
-          ▾
-        </button>
-
-        <div class="submenu">
-          <a href="../FAQ/faq-emotion-trend.html">情緒趨勢圖</a>
-          <a href="../FAQ/faq-diary.html">日記功能</a>
-          <a href="../FAQ/faq-medication.html">藥物紀錄</a>
-          <a href="../FAQ/faq-privacy.html">加密與隱私</a>
-        </div>
-      </div>
+  <header class="in-header">
+  <a class="in-skip" href="#site-main">跳至主要內容</a>
+  <div class="in-wrap in-bar">
+    <a class="in-brand" href="../index.html" aria-label="心域 Innera 首頁"><img src="../favicon.png" alt="" width="44" height="44"><h1>心域</h1> Innera</a>
+    <nav id="primary-nav" aria-label="主要導覽">
+      <a href="../personal/index.html">個人使用</a>
+      <a href="../clinician/clinician.html">醫療合作</a>
+      <a href="../trust/index.html">信任中心</a>
+      <a href="../about/about.html" aria-current="page">關於心域</a>
     </nav>
-  </header>
+    <a class="in-btn" href="../index.html#contact-us">合作洽詢</a>
+    <button class="in-menu" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="導覽選單"><span></span></button>
+  </div>
+</header>
 
-  <main class="about-page-main">
-    <section class="about-hero">
-      <div class="about-hero-copy">
-        <p class="about-kicker">ABOUT INNERA</p>
-        <h2>讓難以說出口的感受，<br>成為能被理解的日常紀錄。</h2>
-        <p class="about-lead">
-          我們希望《心域》不只是工具，而是一個能陪伴使用者梳理情緒、理解自己，
-          也讓照護溝通更清楚的身心照護入口。
-        </p>
-      </div>
-      <div class="about-hero-panel">
-        <div class="about-highlight">
-          <span>核心關注</span>
-          <strong>情緒、睡眠、症狀、用藥</strong>
+  <main id="site-main" tabindex="-1" class="in-home about">
+  <section class="home-intro">
+    <svg class="sky" viewBox="0 0 1440 350" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="mist" x2="0" y2="1"><stop stop-color="#9bcbe7"/><stop offset="1" stop-color="#effaff"/></linearGradient><filter id="soft"><feGaussianBlur stdDeviation="5"/></filter></defs>
+    <path fill="url(#mist)" opacity=".44" filter="url(#soft)" d="M0 150Q110 171 240 264T560 266Q700 194 790 207T1210 143L1440 22V350H0"/>
+    <path fill="url(#mist)" opacity=".65" d="M0 235C240 218 280 349 555 283S820 148 1044 210 1330 120 1440 116V350H0"/>
+    <path fill="#a7d4eb" opacity=".46" d="M0 247C200 338 265 266 520 320S944 268 1080 275 1300 204 1440 171V350H0"/>
+    <path fill="#fff" d="M0 297C300 372 514 293 799 320S1220 352 1440 276V351H0"/>
+    <g fill="none" stroke="white" opacity=".8"><path d="M0 184C370 441 560 146 915 241S1240 229 1440 130"/><path d="M0 200C360 433 552 168 905 251S1255 241 1440 144"/></g></svg>
+    <div class="in-wrap intro">
+      <div class="copy">
+        <div class="eyebrow">ABOUT INNERA
         </div>
-        <div class="about-highlight">
-          <span>我們想做到</span>
-          <strong>溫柔、可信任、長期陪伴</strong>
+        <h2 class="home-title">讓每一段身心健康的旅程，<br><em>都能被更多理解。</em></h2>
+        <p>心域相信，照護不只發生在診間。那些散落在日常生活中的感受與變化，同樣值得被記錄、理解與重視。</p>
+        <div class="position">數位身心健康照護協作平台
         </div>
       </div>
-    </section>
-
-    <section class="about-story-grid">
-      <article class="about-card" id="about-motivation">
-        <p class="about-card-label">Motivation</p>
-        <h3 class="about-subheading">開發動機</h3>
-        <p>創辦人在超過三年的身心科就醫與心理諮商過程中，逐漸發現，真正困難的往往不是「沒有事情可以說」，而是每天的情緒、睡眠、症狀、用藥變化與生活事件累積得太零碎。</p>
-        <p>兩次回診之間可能間隔數週，但實際與醫師溝通的時間有限。當時間拉長後，哪些症狀先出現、藥物調整後有什麼改變、最近發生了哪些重要事件，都可能因為記憶而變得模糊。</p>
-        <p>因此，他開始把每天發生的事情記錄下來，並在回診前重新整理。</p>
-        <p>這些紀錄不一定能直接回答醫療問題，卻能幫助他更完整地回顧一段時間內的變化，也讓回診時的討論有更多具體資訊可以參考。<br>
-        <p>這也讓他開始思考：如果日常紀錄不只是被保存，而是能被整理成有時間脈絡、能帶進回診討論的資訊，會不會更有幫助？</p>
-        </p>
-        <p>於是，《心域》誕生了。</P>
-        <P>
-          心域希望留下兩次回診之間容易被遺忘的日常，將零碎的情緒、症狀、睡眠、用藥與生活事件逐步整理，讓使用者更容易看見自己的變化，也更容易在有限的診間時間裡，說清楚「這段時間真正發生了什麼」。
-        </p>
-      </article>
-
-      <article class="about-card about-card-wide" id="about-expectation">
-        <p class="about-card-label">Expectation</p>
-        <h3 class="about-subheading">我們期許</h3>
-        <p>身心狀態往往很難被一句「最近比較不好」完整描述。</p>
-        <p>情緒、症狀、睡眠、用藥反應與生活事件，可能每天都在變化；當這些資訊只存在記憶裡，時間一久，就很容易變得模糊、零碎，也難以回顧真正的變化脈絡。</p>
-        <p>心域 Innera 希望做的，不只是提供一個記錄工具。</p>
-        <p>我們期待透過持續的日常紀錄，將原本主觀而分散的身心感受，逐步整理成可追蹤、可比較、具有時間脈絡的資料，讓使用者更清楚地看見自己的狀態如何改變。</p>
-        <p>從情緒、症狀、睡眠、活動、用藥，到生活中的重要事件，這些看似零碎的資訊，當被長期累積與整理後，就有機會形成更完整的個人身心狀態軌跡。</p>
-        <p>我們期許未來的身心照護，不再只能依靠回診當下的印象與回憶，而是讓日常生活中真正發生的變化，也能成為理解身心狀態的重要參考。</p>
-        <p>讓感受被記錄，讓變化被看見，讓身心狀態逐步成為可以被理解的資料。</p>
-        <p>這也是心域希望前進的方向。</p>
-      </article>
-
+      <figure><img src="journey.svg" alt="一個人沿著山間小徑，從家出發走向遠方的診所。" width="640" height="500"></figure>
+    </div>
+  </section>
+  <section id="story"><span class="home-anchor" id="about-motivation"></span>
+    <div class="in-wrap story">
+      <div>
+        <div class="label">OUR STORY
+        </div>
+        <h2>從日常紀錄出發，<br>走向更連續的照護。</h2>
+      </div>
+      <div>
+        <p>兩次回診之間，生活仍然持續著。</p>
+        <p>睡眠、情緒、身體感受與用藥情形不斷變化，但這些經歷不一定能在下一次回診時被完整想起。</p>
+        <p>心域希望透過數位工具，讓身心健康紀錄變得更容易，並在個案自主授權下，讓日常資訊成為醫療照護與溝通的參考。</p>
+        <p>從個人使用的健康紀錄 App，到連結個案與醫療人員的協作平台，我們持續探索科技如何更貼近真實的照護需求。</p>
+      </div>
+    </div>
+  </section>
+  <section id="mission"><span class="home-anchor" id="about-expectation"></span>
+    <div class="in-wrap">
+      <h2 class="label">MISSION &amp; VISION</h2>
+      <div class="pair why">
+        <article><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4H20Q22 4 22 6V16Q22 18 20 18H10L4 22V18Q2 18 2 16V6Q2 4 4 4ZM7 9H17M7 13H13"/></svg></i>
+          <div>
+            <h3>品牌使命 <small>Mission</small></h3><strong>讓日常身心健康資訊，成為照護溝通的橋梁。</strong>
+            <p>透過低負擔的日常紀錄與有結構的資訊整理，協助個人理解自身狀態，並支持醫病之間的溝通。</p>
+          </div>
+        </article>
+        <article><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4Q11 13 19 13Q11 14 10 22Q9 14 1 13Q9 12 10 4ZM19 1V8M15.5 4.5h7"/></svg></i>
+          <div>
+            <h3>品牌願景 <small>Vision</small></h3><strong>建立更連續、更具理解與自主性的身心健康照護環境。</strong>
+            <p>期待透過科技與醫療專業的協作，讓兩次回診之間的生活變化不再被遺忘。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="values">
+    <div class="in-wrap">
+      <div class="label">OUR VALUES
+      </div>
+      <h2>我們所重視的，不只是數據。</h2>
+      <div class="four">
+        <article><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M8 14Q12 19 16 14M9 9v1M15 9v1"/></svg></i>
+          <h3>理解</h3><small>Understanding</small>
+          <p>每一份紀錄背後，都是一個人的生活與感受。</p>
+        </article>
+        <article><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21H2Q2 13 10 13T18 21M14 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M17 11l2 2 4-5"/></svg></i>
+          <h3>自主</h3><small>Autonomy</small>
+          <p>尊重每個人的紀錄步調與資料分享意願。</p>
+        </article>
+        <article><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2Q17 5 21 5Q22 18 12 22Q2 18 3 5Q7 5 12 2ZM8 12l3 3 5-6"/></svg></i>
+          <h3>信任</h3><small>Trust</small>
+          <p>重視資料安全、隱私及透明的資訊使用方式。</p>
+        </article>
+        <article><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7M12 7v5l4 2"/></svg></i>
+          <h3>連續照護</h3><small>Continuity</small>
+          <p>讓日常生活中的變化，成為照護溝通的參考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="team">
+    <div class="in-wrap story">
+      <div>
+        <div class="label">WHO WE ARE
+        </div>
+        <h2>因為共同的理念，<br>走在一起。</h2>
+      </div>
+      <div>
+        <p>心域是一個關注身心健康、數位科技與照護溝通的團隊。</p>
+        <p>我們從日常身心健康紀錄的需求出發，透過產品設計、技術開發與使用者需求探索，持續思考如何讓科技成為個人與醫療人員之間的溝通橋梁。</p>
+        <p>我們期待與不同領域的專業工作者交流，共同探索更貼近生活的身心健康照護方式。</p>
+      </div>
+    </div>
+  </section>
+  <div class="in-wrap milestones">
       <article class="about-card about-card-full" id="about-social">
         <p class="about-card-label">Social Impact</p>
         <section class="sdg-section">
@@ -216,7 +196,9 @@
             我們將持續優化「情緒、睡眠、症狀、用藥」四大核心紀錄流程，
             讓使用者在每天只花短時間的情況下，也能留下對照護有幫助的清晰資訊。
           </p>
-          <p>
+          <details>
+            <summary>展開未來規劃</summary>
+            <p>
             心域團隊致力於去除精神疾病與心理諮商的污名，透過科技工具提升心理覺察，
             陪伴使用者在需要時能更早發現、理解並回應自己的心理狀態。
           </p>
@@ -234,73 +216,127 @@
               希望在使用者從自我覺察、日常照護到對外求助的每一個階段，
               都能提供溫柔、即時、可靠且不具壓力的支持，無處安放、難以抒發的情緒能夠被接住。
           </p>
+        </details>
         </article>
-    </section>
+  </div>
+  <section id="articles">
+    <div class="in-wrap story">
+      <div>
+        <div class="label">HEALTH KNOWLEDGE
+        </div>
+        <h2>多一點理解，<br>多一點照顧自己的方式。</h2>
+        <p>透過身心健康相關知識，陪伴每個人逐步認識自己的情緒、睡眠與生活狀態。</p>
+        <div class="actions">
+          <a class="in-btn in-alt" href="https://www.instagram.com/innera0120.mentalhealthapp/">官方 Instagram</a>
+          <a class="resource" href="../guide/guide.html#daily-record">查看紀錄教學</a>
+        </div>
+      </div>
+      <ul>
+        <li><span aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M8 14Q12 19 16 14M9 9v1M15 9v1"/></svg></span>情緒與心理健康<small>內容規劃中</small></li>
+        <li><span aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15A9 9 0 0 1 9 3A9 9 0 1 0 20 15Z"/></svg></span>睡眠與生活節律<small>內容規劃中</small></li>
+        <li><span aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10L12 2 22 10V21H15V14H9V21H2Z"/></svg></span>飲食與身體健康<small>內容規劃中</small></li>
+        <li><span aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5H5Q3 5 3 7V19Q3 21 5 21H17Q19 21 19 19V12M9 15l1-4 9-9 3 3-9 9Z"/></svg></span>身心健康紀錄與自我觀察<small>內容規劃中</small></li>
+      </ul>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="in-wrap">
+      <div class="label">CONNECT WITH US
+      </div>
+      <h2>每一次交流，都是讓心域更好的機會。</h2>
+      <p>無論是產品使用回饋、醫療合作、跨領域交流或其他建議，我們都期待聽見你的想法。</p>
+      <div class="contacts">
+        <article><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5H22V19H2ZM2 5L12 13 22 5"/></svg></i>
+          <h3>一般聯絡與產品回饋</h3>
+          <a href="mailto:innera0120@gmail.com">innera0120@gmail.com</a>
+        </article>
+        <article><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v5a6 6 0 0 0 12 0V3M3 3h2m8 0h2M9 14v2a5 5 0 0 0 10 0v-3m2-2a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg></i>
+          <h3>醫療合作洽詢</h3>
+          <a class="in-btn" href="../index.html#contact-us">聯繫醫療合作</a>
+        </article>
+        <article><i aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4H20Q22 4 22 6V16Q22 18 20 18H10L4 22V18Q2 18 2 16V6Q2 4 4 4ZM7 9H17M7 13H13"/></svg></i>
+          <h3>官方社群平台</h3>
+          <a href="https://www.instagram.com/innera0120.mentalhealthapp/">Instagram</a>
+          <a href="https://line.me/R/ti/p/%40768aiwjs">LINE @768aiwjs</a>
+        </article>
+      </div>
+    </div>
+  </section>
   </main>
- <footer>
-  <p>copyright © 2026 心域 Innera All rights reserved.</p>
+ <footer class="in-footer">
+  <div class="in-wrap">
+    <div class="in-map">
+      <div class="in-identity">
+        <a class="in-brand" href="../index.html"><img src="../favicon.png" width="44" height="44" alt="">心域 Innera</a>
+        <span>數位身心健康照護協作平台</span>
+        <span>讓兩次回診之間的變化，不再被遺忘。</span>
+        <div class="in-row"><a href="mailto:innera0120@gmail.com">Email</a><a href="https://www.instagram.com/innera0120.mentalhealthapp/">Instagram</a><a href="https://line.me/R/ti/p/%40768aiwjs">LINE</a></div>
+      </div>
+      <div>
+        <b>個人使用</b>
+        <a href="../personal/index.html">認識心域 App</a>
+        <a href="../personal/index.html#features">功能特色</a>
+        <a href="../guide/guide.html">使用教學</a>
+        <a href="../personal/index.html#download">App 下載</a>
+      </div>
+      <div>
+        <b>醫療合作</b>
+        <a href="../clinician/clinician.html">醫療端介紹</a>
+        <a href="../clinician/clinician.html#connection">照護連結</a>
+        <a href="../clinician/clinician.html#clinical-system">產品展示</a>
+        <a href="../index.html#contact-us">合作洽詢</a>
+      </div>
+      <div>
+        <b>信任中心</b>
+        <a href="../trust/index.html#security">資料安全</a>
+        <a href="../trust/index.html#authorization">資料授權機制</a>
+        <a href="../FAQ/faq-privacy.html">加密與隱私 FAQ</a>
+        <a href="../privacy.html">隱私權政策</a>
+        <a href="../FAQ/faq.html">常見問題</a>
+      </div>
+      <div>
+        <b>關於心域</b>
+        <a href="../about/about.html">關於心域</a>
+        <a href="../about/about.html#mission">品牌理念</a>
+        <a href="../about/about.html#team">認識我們</a>
+        <a href="../about/about.html#articles">衛教文章</a>
+        <a href="../about/about.html#contact">聯絡我們</a>
+      </div>
+    </div>
+    <details class="in-more">
+      <summary>更多教學、常見問題與品牌資訊</summary>
+      <div class="in-row">
+        <a href="../guide/guide.html#quick-start">快速開始</a>
+        <a href="../guide/guide.html#daily-record">日常紀錄</a>
+        <a href="../guide/guide.html#trend">趨勢</a>
+        <a href="../guide/guide.html#medicine">用藥</a>
+        <a href="../guide/guide.html#summary">回診摘要</a>
+        <a href="../FAQ/faq-emotion-trend.html">情緒趨勢 FAQ</a>
+        <a href="../FAQ/faq-diary.html">日記 FAQ</a>
+        <a href="../FAQ/faq-medication.html">用藥 FAQ</a>
+        <a href="../articles/index.html">心理健康專欄</a>
+        <a href="../about/about.html#about-motivation">開發動機</a>
+        <a href="../about/about.html#about-expectation">品牌願景</a>
+        <a href="../about/about.html#about-social">社會責任</a>
+        <a href="../about/about.html#about-timeline">發展歷程</a>
+        <a href="../about/about.html#about-roadmap">未來藍圖</a>
+      </div>
+    </details>
+    <div class="in-row in-stores">
+      <b>App 下載</b>
+      <a href="https://play.google.com/store/apps/details?id=tw.heartsshine.app">Google Play</a>
+      <a href="https://apps.apple.com/app/%E5%BF%83%E5%9F%9F/id6761364532">App Store</a>
+    </div>
+    <div>心域提供身心健康紀錄、資訊整理及照護溝通輔助功能，不提供醫療診斷或治療建議，亦不取代醫療專業判斷。</div>
+    <div class="in-row in-legal">
+      <span>© 2026 Innera. All rights reserved.</span>
+      <a href="../privacy.html">隱私權政策</a>
+      <a href="../terms.html">服務條款</a>
+      <a href="../index.html#analytics-consent-settings">Cookie 設定</a>
+    </div>
+  </div>
 </footer>
 
-<script>
-  (function () {
-    const navbar = document.querySelector(".navbar");
-    const navToggle = document.querySelector(".nav-toggle");
-    const primaryNav = document.getElementById("primary-nav");
-    const submenuItems = primaryNav ? Array.from(primaryNav.querySelectorAll(".has-submenu")) : [];
 
-    function closeMobileNav() {
-      if (!navbar || !navToggle) {
-        return;
-      }
-
-      navbar.classList.remove("is-open");
-      navToggle.setAttribute("aria-expanded", "false");
-
-      submenuItems.forEach((item) => {
-        item.classList.remove("submenu-open");
-        const toggle = item.querySelector(".submenu-toggle");
-        if (toggle) {
-          toggle.setAttribute("aria-expanded", "false");
-        }
-      });
-    }
-
-    if (!navbar || !navToggle || !primaryNav) {
-      return;
-    }
-
-    navToggle.addEventListener("click", () => {
-      const isOpen = navbar.classList.toggle("is-open");
-      navToggle.setAttribute("aria-expanded", String(isOpen));
-    });
-
-    primaryNav.querySelectorAll("a").forEach((anchor) => {
-      anchor.addEventListener("click", () => {
-        if (window.matchMedia("(max-width: 768px)").matches) {
-          closeMobileNav();
-        }
-      });
-    });
-
-    submenuItems.forEach((item) => {
-      const toggle = item.querySelector(".submenu-toggle");
-      if (!toggle) {
-        return;
-      }
-
-      toggle.addEventListener("click", (event) => {
-        event.preventDefault();
-        const isSubmenuOpen = item.classList.toggle("submenu-open");
-        toggle.setAttribute("aria-expanded", String(isSubmenuOpen));
-      });
-    });
-
-    window.addEventListener("resize", () => {
-      if (!window.matchMedia("(max-width: 768px)").matches) {
-        closeMobileNav();
-      }
-    });
-  })();
-</script>
 </body>
 </html>

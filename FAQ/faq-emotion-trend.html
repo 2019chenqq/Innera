@@ -4,208 +4,176 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>情緒趨勢圖 QA | 心域 Innera</title>
+  <link rel="canonical" href="https://innerahealthcare.com/FAQ/faq-emotion-trend.html">
+  <meta property="og:title" content="情緒趨勢圖 QA | 心域 Innera">
+  <meta property="og:description" content="情緒趨勢圖 QA（網站版）：了解趨勢線斷線、空心點、資料不足提示與移動平均的顯示邏輯。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://innerahealthcare.com/FAQ/faq-emotion-trend.html">
+  <meta property="og:image" content="https://innerahealthcare.com/favicon.png">
+
   <meta name="description" content="情緒趨勢圖 QA（網站版）：了解趨勢線斷線、空心點、資料不足提示與移動平均的顯示邏輯。">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="faq.css">
   <link rel="icon" type="image/png" sizes="1200x1200" href="../favicon.png">
+<link rel="stylesheet" href="../site-shell.css">
+<script defer src="../site-shell.js"></script>
 </head>
 <body>
-  <header class="navbar">
-    <a class="logo-area" href="../index.html" aria-label="回到首頁">
-      <img src="../favicon.png" class="logo" alt="心域 Logo">
-      <div class="brand-text">
-        <div class="brand-title">
-          <h1>心域</h1>
-          <span>INNERA</span>
-        </div>
-      </div>
-    </a>
-
-    <button class="nav-toggle" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="primary-nav">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-    <nav id="primary-nav">
-      <a href="../index.html">首頁</a>
-      <div class="nav-item has-submenu">
-        <a href="../about/about.html">關於我們</a>
-        <button class="submenu-toggle" type="button" aria-label="展開關於我們子選單" aria-expanded="false">▾</button>
-        <div class="submenu">
-          <a href="../about/about.html#about-motivation">開發動機</a>
-          <a href="../about/about.html#about-expectation">我們期許</a>
-          <a href="../about/about.html#about-social">社會議題</a>
-          <a href="../about/about.html#about-timeline">發展時間線</a>
-          <a href="../about/about.html#about-roadmap">未來規劃</a>
-        </div>
-      </div>
-      <div class="nav-item has-submenu">
-        <a href="../guide/guide.html">App 導覽</a>
-        <button
-          class="submenu-toggle"
-          type="button"
-          aria-label="展開 App 導覽子選單"
-          aria-expanded="false"
-        >
-          ▾
-        </button>
-
-        <div class="submenu">
-          <a href="../guide/guide.html#quick-start">快速開始</a>
-          <a href="../guide/guide.html#daily-record">日常紀錄</a>
-          <a href="../guide/guide.html#trend">看懂趨勢</a>
-          <a href="../guide/guide.html#medicine">用藥管理</a>
-          <a href="../guide/guide.html#summary">帶進回診</a>
-        </div>
-      </div>
-
-      <a href="../clinician/clinician.html">醫療端</a>
-
-      <a href="../index.html#contact-us">聯繫我們</a>
-      <div class="nav-item has-submenu">
-        <a href="faq.html">常見問題</a>
-        <button class="submenu-toggle" type="button" aria-label="展開常見問題子選單" aria-expanded="false">▾</button>
-        <div class="submenu">
-          <a href="faq-emotion-trend.html">情緒趨勢圖</a>
-          <a href="faq-diary.html">日記功能</a>
-          <a href="faq-medication.html">藥物紀錄</a>
-          <a href="faq-privacy.html">加密與隱私</a>
-        </div>
-      </div>
+  <header class="in-header">
+  <a class="in-skip" href="#site-main">跳至主要內容</a>
+  <div class="in-wrap in-bar">
+    <a class="in-brand" href="../index.html" aria-label="心域 Innera 首頁"><img src="../favicon.png" alt="" width="44" height="44"><h1>心域</h1> Innera</a>
+    <nav id="primary-nav" aria-label="主要導覽">
+      <a href="../personal/index.html">個人使用</a>
+      <a href="../clinician/clinician.html">醫療合作</a>
+      <a href="../trust/index.html">信任中心</a>
+      <a href="../about/about.html">關於心域</a>
     </nav>
-  </header>
+    <a class="in-btn" href="../index.html#contact-us">合作洽詢</a>
+    <button class="in-menu" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="導覽選單"><span></span></button>
+  </div>
+</header>
 
-  <main class="faq-page">
-    <section class="faq-wrap">
+  <main id="site-main" tabindex="-1" class="faq-page">
+    <section class="faq-wrap in-wrap">
       <header class="faq-hero">
-        <p class="faq-kicker">FAQ / 情緒趨勢圖</p>
-        <h2>情緒趨勢圖 QA</h2>
+        <a class="faq-back" href="faq.html">← 返回常見問題</a>
+        <h2>情緒趨勢圖</h2>
         <p>以下整理趨勢圖常見顯示邏輯與判讀方式，幫助你更清楚理解圖表資訊。</p>
       </header>
 
-      <div class="faq-list">
-        <article class="faq-item">
-          <h3>Q1：為什麼我的趨勢線有時候會斷掉？</h3>
+      <div class="faq-layout">
+        <nav class="faq-nav" aria-label="切換問題分類">
+          <a href="faq-emotion-trend.html" aria-current="page"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3V21H22M6 15l5-6 4 3 6-8"/></svg>情緒趨勢圖</a>
+          <a href="faq-diary.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5H5Q3 5 3 7V19Q3 21 5 21H17Q19 21 19 19V12M9 15l1-4 9-9 3 3-9 9Z"/></svg>日記功能</a>
+          <a href="faq-medication.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13L13 4C19-2 26 6 20 11L11 20C5 26-2 18 4 13ZM9 8l7 7"/></svg>藥物紀錄</a>
+          <a href="faq-privacy.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2Q17 5 21 5Q22 18 12 22Q2 18 3 5Q7 5 12 2ZM8 12l3 3 5-6"/></svg>加密與隱私</a>
+        </nav>
+        <div class="faq-content">
+          <div class="faq-list">
+        <details class="faq-item" open><summary><h3>Q1：為什麼我的趨勢線有時候會斷掉？</h3></summary>
           <p>A：線段中間斷開，通常代表那幾天沒有可用情緒紀錄。系統不會把缺漏資料自動補成 0 分，所以會用「斷線或虛線」提醒你：這段不是完整連續資料。</p>
-        </article>
+        </details>
 
-        <article class="faq-item">
-          <h3>Q2：為什麼有些點是空心的？</h3>
+        <details class="faq-item"><summary><h3>Q2：為什麼有些點是空心的？</h3></summary>
           <p>A：空心點表示該點是「資料較少時的參考值」。例如在 7 日移動平均中，視窗內有紀錄但天數不足，系統會保留這個點作為提示，但不把它當成高可信度的完整趨勢點。</p>
-        </article>
+        </details>
 
-        <article class="faq-item">
-          <h3>Q3：沒有填寫的那天，系統會當成 0 分嗎？</h3>
+        <details class="faq-item"><summary><h3>Q3：沒有填寫的那天，系統會當成 0 分嗎？</h3></summary>
           <p>A：不會。沒有資料就是「空值」，不是低分。這樣可以避免把「沒記錄」誤判成「情緒很差」。</p>
-        </article>
+        </details>
 
-        <article class="faq-item">
-          <h3>Q4：為什麼有時候只看到點，沒有看到趨勢線？</h3>
+        <details class="faq-item"><summary><h3>Q4：為什麼有時候只看到點，沒有看到趨勢線？</h3></summary>
           <p>A：當連續資料天數不足時，系統會只顯示單點，而不強行連成曲線。這是為了避免用太少的資料畫出可能誤導的趨勢。</p>
-        </article>
+        </details>
 
-        <article class="faq-item">
-          <h3>Q5：7 天、30 天、90天、全部，看到的線為什麼不一樣？</h3>
+        <details class="faq-item"><summary><h3>Q5：7 天、30 天、90天、全部，看到的線為什麼不一樣？</h3></summary>
           <p>A：</p>
           <ul>
             <li>7 天：以每日原始值為主，能看到短期波動。</li>
             <li>30 天／90天／全部：使用 7 日移動平均，讓中長期趨勢更穩定、更容易閱讀。</li>
           </ul>
-        </article>
+        </details>
 
-        <article class="faq-item">
-          <h3>Q6：圖上的粉紅背景是什麼？</h3>
+        <details class="faq-item"><summary><h3>Q6：圖上的粉紅背景是什麼？</h3></summary>
           <p>A：粉紅區塊代表生理期區間，用來幫助你觀察情緒變化是否與生理週期有時間上的重疊。</p>
-        </article>
+        </details>
 
-        <article class="faq-item">
-          <h3>Q7：如果某段時間完全沒資料，會怎麼顯示？</h3>
+        <details class="faq-item"><summary><h3>Q7：如果某段時間完全沒資料，會怎麼顯示？</h3></summary>
           <p>A：系統會顯示「資料不足，無法顯示趨勢圖」等提示，而不是畫出不準確的線。</p>
-        </article>
+        </details>
 
-        <article class="faq-item">
-          <h3>Q8：為什麼有時候線看起來跳很大？</h3>
+        <details class="faq-item"><summary><h3>Q8：為什麼有時候線看起來跳很大？</h3></summary>
           <p>A：可能是中間有缺漏日，或該時段紀錄密度不均。建議搭配日期與虛線提示一起看，能更準確理解變化原因。</p>
-        </article>
+        </details>
 
-        <article class="faq-item">
-          <h3>Q9：我要怎麼讓圖表更有參考價值？</h3>
+        <details class="faq-item"><summary><h3>Q9：我要怎麼讓圖表更有參考價值？</h3></summary>
           <p>A：穩定記錄比一次記很多更有幫助。即使每天只填 1-2 個重點，連續 2-4 週後，趨勢就會明顯、判讀也更準確。</p>
-        </article>
+        </details>
 
-        <article class="faq-item">
-          <h3>Q10：這張圖可以拿來做醫療診斷嗎？</h3>
+        <details class="faq-item"><summary><h3>Q10：這張圖可以拿來做醫療診斷嗎？</h3></summary>
           <p>A：不能。這張圖是自我觀察工具，不是診斷結果。若你長期感到明顯困擾，建議尋求專業醫療或心理協助。</p>
-        </article>
+        </details>
+      </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>copyright © 2026 心域 Innera All rights reserved.</p>
-  </footer>
+  <footer class="in-footer">
+  <div class="in-wrap">
+    <div class="in-map">
+      <div class="in-identity">
+        <a class="in-brand" href="../index.html"><img src="../favicon.png" width="44" height="44" alt="">心域 Innera</a>
+        <span>數位身心健康照護協作平台</span>
+        <span>讓兩次回診之間的變化，不再被遺忘。</span>
+        <div class="in-row"><a href="mailto:innera0120@gmail.com">Email</a><a href="https://www.instagram.com/innera0120.mentalhealthapp/">Instagram</a><a href="https://line.me/R/ti/p/%40768aiwjs">LINE</a></div>
+      </div>
+      <div>
+        <b>個人使用</b>
+        <a href="../personal/index.html">認識心域 App</a>
+        <a href="../personal/index.html#features">功能特色</a>
+        <a href="../guide/guide.html">使用教學</a>
+        <a href="../personal/index.html#download">App 下載</a>
+      </div>
+      <div>
+        <b>醫療合作</b>
+        <a href="../clinician/clinician.html">醫療端介紹</a>
+        <a href="../clinician/clinician.html#connection">照護連結</a>
+        <a href="../clinician/clinician.html#clinical-system">產品展示</a>
+        <a href="../index.html#contact-us">合作洽詢</a>
+      </div>
+      <div>
+        <b>信任中心</b>
+        <a href="../trust/index.html#security">資料安全</a>
+        <a href="../trust/index.html#authorization">資料授權機制</a>
+        <a href="../FAQ/faq-privacy.html">加密與隱私 FAQ</a>
+        <a href="../privacy.html">隱私權政策</a>
+        <a href="../FAQ/faq.html">常見問題</a>
+      </div>
+      <div>
+        <b>關於心域</b>
+        <a href="../about/about.html">關於心域</a>
+        <a href="../about/about.html#mission">品牌理念</a>
+        <a href="../about/about.html#team">認識我們</a>
+        <a href="../about/about.html#articles">衛教文章</a>
+        <a href="../about/about.html#contact">聯絡我們</a>
+      </div>
+    </div>
+    <details class="in-more">
+      <summary>更多教學、常見問題與品牌資訊</summary>
+      <div class="in-row">
+        <a href="../guide/guide.html#quick-start">快速開始</a>
+        <a href="../guide/guide.html#daily-record">日常紀錄</a>
+        <a href="../guide/guide.html#trend">趨勢</a>
+        <a href="../guide/guide.html#medicine">用藥</a>
+        <a href="../guide/guide.html#summary">回診摘要</a>
+        <a href="../FAQ/faq-emotion-trend.html">情緒趨勢 FAQ</a>
+        <a href="../FAQ/faq-diary.html">日記 FAQ</a>
+        <a href="../FAQ/faq-medication.html">用藥 FAQ</a>
+        <a href="../articles/index.html">心理健康專欄</a>
+        <a href="../about/about.html#about-motivation">開發動機</a>
+        <a href="../about/about.html#about-expectation">品牌願景</a>
+        <a href="../about/about.html#about-social">社會責任</a>
+        <a href="../about/about.html#about-timeline">發展歷程</a>
+        <a href="../about/about.html#about-roadmap">未來藍圖</a>
+      </div>
+    </details>
+    <div class="in-row in-stores">
+      <b>App 下載</b>
+      <a href="https://play.google.com/store/apps/details?id=tw.heartsshine.app">Google Play</a>
+      <a href="https://apps.apple.com/app/%E5%BF%83%E5%9F%9F/id6761364532">App Store</a>
+    </div>
+    <div>心域提供身心健康紀錄、資訊整理及照護溝通輔助功能，不提供醫療診斷或治療建議，亦不取代醫療專業判斷。</div>
+    <div class="in-row in-legal">
+      <span>© 2026 Innera. All rights reserved.</span>
+      <a href="../privacy.html">隱私權政策</a>
+      <a href="../terms.html">服務條款</a>
+      <a href="../index.html#analytics-consent-settings">Cookie 設定</a>
+    </div>
+  </div>
+</footer>
 
-  <script>
-    (function () {
-      const navbar = document.querySelector(".navbar");
-      const navToggle = document.querySelector(".nav-toggle");
-      const primaryNav = document.getElementById("primary-nav");
-      const submenuItems = primaryNav ? Array.from(primaryNav.querySelectorAll(".has-submenu")) : [];
 
-      function closeMobileNav() {
-        if (!navbar || !navToggle) {
-          return;
-        }
-
-        navbar.classList.remove("is-open");
-        navToggle.setAttribute("aria-expanded", "false");
-
-        submenuItems.forEach((item) => {
-          item.classList.remove("submenu-open");
-          const toggle = item.querySelector(".submenu-toggle");
-          if (toggle) {
-            toggle.setAttribute("aria-expanded", "false");
-          }
-        });
-      }
-
-      if (!navbar || !navToggle || !primaryNav) {
-        return;
-      }
-
-      navToggle.addEventListener("click", () => {
-        const isOpen = navbar.classList.toggle("is-open");
-        navToggle.setAttribute("aria-expanded", String(isOpen));
-      });
-
-      primaryNav.querySelectorAll("a").forEach((anchor) => {
-        anchor.addEventListener("click", () => {
-          if (window.matchMedia("(max-width: 768px)").matches) {
-            closeMobileNav();
-          }
-        });
-      });
-
-      submenuItems.forEach((item) => {
-        const toggle = item.querySelector(".submenu-toggle");
-        if (!toggle) {
-          return;
-        }
-
-        toggle.addEventListener("click", (event) => {
-          event.preventDefault();
-          const isSubmenuOpen = item.classList.toggle("submenu-open");
-          toggle.setAttribute("aria-expanded", String(isSubmenuOpen));
-        });
-      });
-
-      window.addEventListener("resize", () => {
-        if (!window.matchMedia("(max-width: 768px)").matches) {
-          closeMobileNav();
-        }
-      });
-    })();
-  </script>
 </body>
 </html>
